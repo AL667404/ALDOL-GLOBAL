@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALDOL</title>
+    <link rel="stylesheet" href="aldol.css">
+    <style>
+        /* Styles pour l'en-tête et les onglets */
+        .header {
+            position: relative; /* Nécessaire pour le positionnement absolu des onglets */
+            text-align: center; /* Centre le contenu de l'image */
+        }
+
+        .navigation {
+            position: absolute; /* Positionne les onglets par rapport à l'en-tête */
+            top: 10px; /* Espacement du haut */
+            left: 20px; /* Espacement à gauche */
+            display: flex; /* Utilise flexbox pour l'alignement horizontal */
+        }
+
+        .nav-link {
+            margin: 0 15px; /* Espacement entre les liens */
+            text-decoration: none; /* Supprime le soulignement des liens */
+            color: white; /* Couleur blanche pour les liens */
+            font-weight: bold; /* Gras pour plus de visibilité */
+        }
+
+        .content {
+            text-align: center; /* Centre le texte dans le contenu principal */
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ENTÊTE -->
+    <header class="header">
+        <nav class="navigation">
+            <a href="#" class="nav-link">Accueil</a>
+            <a href="#" class="nav-link">Contact</a>
+            <a href="#" class="nav-link">À propos</a>
+        </nav>
+        <img src="ima.jpg" alt="ALDOL - Action Locale pour le Développement et l’Orientation des Leaders">
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main class="content">
+        <p class="main-message">
+            Le site internet d'ALDOL - Action Locale pour le Développement <br>et l'Orientation 
+            des Leaders est actuellement en cours de maintenance afin d'améliorer votre expérience. 
+            Nous vous remercions pour votre compréhension.<br>
+            Le site sera de nouveau accessible très prochainement.
+        </p>
+    </main>
+
+    <!-- PIED DE PAGE (IMAGE) -->
+    <footer class="footer-image">
+        <img src="pied de page.jpeg" alt="Pied de page ALDOL">
+    </footer>
+
+</body>
+</html>
